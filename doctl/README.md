@@ -42,10 +42,10 @@ doc.tl MCP server.
    ```
 
 3. **Install the plugin** (see the marketplace README one level up), or run it
-   directly for local testing:
+   directly for local testing from the marketplace root:
 
    ```bash
-   claude --plugin-dir ./doctl-plugin/doctl
+   claude --plugin-dir ./doctl
    ```
 
 4. Verify the server connected with `/mcp`. Then just ask Claude to "publish this

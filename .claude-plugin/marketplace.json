@@ -1,0 +1,15 @@
+{
+  "name": "doctl",
+  "description": "doc.tl plugins for Claude Code — publish AI output as shareable web pages and build searchable knowledge collections.",
+  "owner": {
+    "name": "doc.tl",
+    "url": "https://doc.tl"
+  },
+  "plugins": [
+    {
+      "name": "doctl",
+      "source": "./doctl",
+      "description": "Publish markdown to shareable doc.tl pages and build searchable knowledge collections via the doc.tl MCP server."
+    }
+  ]
+}
