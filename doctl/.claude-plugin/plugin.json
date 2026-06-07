@@ -1,0 +1,14 @@
+{
+  "name": "doctl",
+  "displayName": "doc.tl — the publish button for AI output",
+  "version": "0.1.0",
+  "description": "Publish markdown as a beautiful, shareable web page and build searchable knowledge collections, straight from Claude via the doc.tl MCP server.",
+  "author": {
+    "name": "doc.tl",
+    "url": "https://doc.tl"
+  },
+  "homepage": "https://doc.tl",
+  "repository": "https://github.com/marcjfj/doctl",
+  "license": "MIT",
+  "keywords": ["mcp", "publishing", "markdown", "knowledge-base", "rag", "doc.tl"]
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "doctl": {
+      "type": "http",
+      "url": "${DOCTL_MCP_URL:-https://doc.tl/api/mcp}",
+      "headers": {
+        "Authorization": "Bearer ${DOCTL_API_KEY}"
+      }
+    },
+    "doctl-knowledge": {
+      "type": "http",
+      "url": "${DOCTL_COLLECTION_URL:-https://doc.tl/api/mcp}",
+      "headers": {
+        "Authorization": "Bearer ${DOCTL_API_KEY}"
+      }
+    }
+  }
+}
